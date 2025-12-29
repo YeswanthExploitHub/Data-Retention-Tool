@@ -1,0 +1,19 @@
+{
+  "target_directory": "D:\\New folder (3)",
+
+  "retention_rules_minutes": {
+    ".txt": 1,
+    ".docx": 3,
+    ".pptx": 7
+  },
+
+  "default_retention_minutes": 10,
+
+  "exclude_files": [
+    "cleanup.py",
+    "data_retention.log",
+    "preview_report.txt"
+  ],
+
+  "max_delete_per_run": 5
+}
